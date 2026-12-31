@@ -33,6 +33,10 @@
 
 - [Last 30 Days](https://github.com/mvanhorn/last30days-skill) — 面向 AI Agent 的跨平台近期信息检索与研究 Skill，可聚合 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 等来源，按互动信号整理并生成研究简报；数据源可用性因凭据和本地工具配置而异。
 
+### 写作与文本编辑
+
+- [Humanizer](https://github.com/blader/humanizer) — 面向多种 AI Agent 的文本润色 Skill，主要针对英文写作中的 26 种常见 AI 风格特征进行审查与改写，也可参考用户提供的写作样本调整语气；改写后新增的事实应自行核实。
+
 ### 办公文档与自动化
 
 - [GenOffice](https://github.com/genspark-ai/genoffice) — 开源 AI 办公套件，支持 Word、Excel、PowerPoint、PDF、Markdown 和 HTML 编辑，并提供 CLI 与 Agent Skill，让 Claude Code、Codex、Cursor 等客户端在本地创建和编辑 `.docx`、`.xlsx`、`.pptx` 文件。
