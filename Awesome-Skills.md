@@ -29,6 +29,10 @@
 - [Banana Slides](https://github.com/Anionex/banana-slides) — 基于图像生成模型的 AI PPT 应用，支持从一句话、大纲、文档或图片生成演示文稿，上传自定义模板与素材，通过自然语言修改内容，并导出可编辑 PPTX。
 - [Presenton](https://github.com/presenton/presenton) — 支持自托管的开源 AI 演示文稿生成工具与 API，可接入 Ollama、OpenAI、Gemini 等模型服务，根据提示词或文档生成幻灯片，支持自定义模板、拖拽编辑，并导出可编辑 PPTX 或 PDF。
 
+### 信息检索与研究
+
+- [Last 30 Days](https://github.com/mvanhorn/last30days-skill) — 面向 AI Agent 的跨平台近期信息检索与研究 Skill，可聚合 Reddit、X、YouTube、TikTok、Hacker News、Polymarket 等来源，按互动信号整理并生成研究简报；数据源可用性因凭据和本地工具配置而异。
+
 ### 办公文档与自动化
 
 - [GenOffice](https://github.com/genspark-ai/genoffice) — 开源 AI 办公套件，支持 Word、Excel、PowerPoint、PDF、Markdown 和 HTML 编辑，并提供 CLI 与 Agent Skill，让 Claude Code、Codex、Cursor 等客户端在本地创建和编辑 `.docx`、`.xlsx`、`.pptx` 文件。
