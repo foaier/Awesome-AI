@@ -17,6 +17,7 @@
 - [Wish Motion Skills](https://github.com/wish-motion/skills) — 面向 Claude Code、Codex、Cursor 等 AI Agent 的视频、动效与音频 Skills 合集，包含宣传片制作、代码动画 MV 和 CC0 乐器采样编曲等技能，并提供分镜、渲染、质量检查脚本及中文实操教程。
 - [Pixel MV](https://github.com/mushroom42/pixel-mv) — 面向 Claude Code 的像素 RPG 风格 MV 制作 Skill，使用 Python 与 Pillow 逐帧绘制动画，将歌曲制作成像素风格音乐视频。
 - [Pixel MV Studio（像素 MV 工作室）](https://github.com/MQIMQ/pixel-mv-studio) — 面向 Claude Code、Codex、Cursor、Trae 等 AI Agent 的 Q 版像素风 MV 制作 Skill，使用 Node.js 与 Skia 逐帧绘制动画，通过 FFmpeg 导出 MP4，支持横竖屏、歌词同步和 3:4 封面生成。
+- [Huobao Drama（火宝短剧）](https://github.com/chatfire-AI/huobao-drama) — 内置可编辑 Agent Skills 的 AI 短剧制作平台，支持剧本改写、角色与场景提取、分镜制作、图像与视频生成，以及字幕处理和整集导出；项目声明采用 CC BY-NC-SA 4.0 非商业许可。
 
 ### PPT 与演示文稿
 
