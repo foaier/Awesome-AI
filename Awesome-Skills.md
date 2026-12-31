@@ -9,6 +9,8 @@
 - [Huashu Design](https://github.com/alchaincyf/huashu-design) — 面向 Claude Code、Codex、Cursor 等 AI Agent 的设计 Skill，支持网页、App 原型、App Store 宣传图、小红书图文、可编辑 PPTX、动画和信息图制作。
 - [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 面向多种 AI Agent 与前端框架的 UI/UX 设计 Skill，提供可检索的设计风格、配色、字体、组件和设计规范，辅助生成适配项目需求的完整设计系统与界面。
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill) — 面向编程 Agent 的网页设计 Skill，可根据需求与素材制作网站、作品集和仪表盘，通过视觉参考确定设计方向，并在浏览器中检查页面效果。
+- [Hallmark](https://github.com/Nutlope/hallmark) — 适用于 Claude Code、Codex、Cursor 和 OpenCode 的网页设计 Skill，提供多种视觉主题、浏览器页面检查，以及现有页面的重设计与审查能力。
+- [Emil Kowalski Skills](https://github.com/emilkowalski/skills) — 面向设计师与开发者的界面和动画 Skills 合集，涵盖交互动效设计与审查、移动端体验、UI 调研、原型制作和布局问题排查。
 
 ### 视频动效与音频创作
 
